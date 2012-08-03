@@ -3,7 +3,7 @@
 This table lists the features currently implemented for the disk filesystems supported by the Dragon Tools library.
 
 {|
-| Feature                || DragonDos || OS-9 || FLEX || RS-DOS  
+! Feature                !! DragonDos !! OS-9 !! FLEX !! RS-DOS  
 |-
 | List files             || yes       || yes  || yes  || yes
 |-
