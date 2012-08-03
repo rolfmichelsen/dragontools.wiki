@@ -1,0 +1,32 @@
+==Supported features==
+
+This table lists the features currently implemented for the disk filesystems supported by the Dragon Tools library.
+
+{|
+| Feature                || DragonDos || OS-9 || FLEX || RS-DOS  
+|-
+| List files             || yes       || yes  || yes  || yes
+|-
+| Check file existence   || yes       || yes  || yes  || yes   
+|-
+| Read file              || yes       || no   || no   || no     
+|-
+| Write file             || yes       || no   || no   || no    
+|-
+| Delete file            || yes       || no   || no   || no     
+|-
+| Rename file            || yes       || no   || no   || no     
+|-
+| Get free space         || yes       || yes  || no   || yes   
+|-
+| Create directory       || n/a       || no   || n/a  || n/a
+|-
+| Delete directory       || n/a       || no   || n/a  || n/a
+|-
+| Create filesystem      || yes       || no   || no   || no    
+|-
+| Check sector allocated || yes       || yes  || no   || yes     
+|-
+| Check filesystem       || yes       || yes  || no   || yes     
+|-
+|}
