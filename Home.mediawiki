@@ -1,4 +1,9 @@
-Main feature areas
+==Introduction==
+
+To be added...
+
+
+==Main feature areas==
 
 * [[Disk filesystems]]
 * Tape filesystems
