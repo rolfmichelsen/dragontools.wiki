@@ -1,6 +1,6 @@
 ==Supported features==
 
-This table lists the features currently implemented for the disk filesystems supported by the Dragon Tools library.
+This table lists the features currently implemented for the disk filesystems supported by the Dragon Tools library. The library will throw a <code>NotImplementedException</code> if an application tries to use an unsupported feature.
 
 {|
 ! Feature                      !! DragonDos !! OS-9 !! FLEX !! RS-DOS  
