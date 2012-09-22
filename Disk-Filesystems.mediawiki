@@ -9,7 +9,7 @@ This table lists the features currently implemented for the disk filesystems sup
 |-
 | Check file existence         || yes       || yes  || yes  || yes   
 |-
-| Read file                    || yes       || no   || no   || no     
+| Read file                    || yes       || yes  || no   || no     
 |-
 | Write file                   || yes       || no   || no   || no    
 |-
