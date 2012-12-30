@@ -4,7 +4,7 @@
 
 The library is written entirely in C# and compiled into a managed .NET assembly.  The library currently need Windows .NET Framework 4.0 to be installed.  The source code is maintained as a Visual Studio 2010 solution.  You should be able to use the free Visual Studio 2010 Express edition to play with the code.
 
-Source and binaries are available under a BSD licence.  See the License.txt file in the repository for details.
+Source and binaries are available under a BSD licence.  See the License.txt file in the repository for details. Binary releases are available from http://www.rolfmichelsen.com/dragontools
 
 
 ==Development status==
