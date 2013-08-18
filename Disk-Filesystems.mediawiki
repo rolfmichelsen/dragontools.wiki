@@ -30,3 +30,13 @@ This table lists the features currently implemented for the disk filesystems sup
 | Check filesystem consistency || yes       || yes  || no   || yes     
 |-
 |}
+
+The filesystem is hosted in a virtual disk.  These virtual disk formats are currently supported.
+{|
+! Virtual disk format !! Read !! Write
+|-
+| VDK                 || Yes  || Yes
+|-
+| JVC / DSK           || Yes  || Yes
+|-
+|}
