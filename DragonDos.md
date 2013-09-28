@@ -1,6 +1,3 @@
-Description
------------
-
 *DragonDos* is a command line tool for accessing and manipulating DragonDos
 filesystems hosted in virtual diskette images.  In particular, files can be
 copied between the virtual DragonDos filesystem and the host Windows filesystem.
