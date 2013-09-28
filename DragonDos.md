@@ -1,5 +1,5 @@
 Description
-===========
+-----------
 
 *DragonDos* is a command line tool for accessing and manipulating DragonDos
 filesystems hosted in virtual diskette images.  In particular, files can be
@@ -8,7 +8,7 @@ The program currently supports the VDK and DSK virtual diskette formats.
 
 
 Usage
-=====
+-----
 
 ####DragonDos *command filesystem arguments [options]*
 
@@ -22,7 +22,7 @@ information will be displayed.
 
 
 Commands
-========
+--------
 
 ####CHECK *filesystem*
 
@@ -102,7 +102,7 @@ BASIC program
 
 
 Examples
-========
+--------
 
     C:\> DragonDos dir disk.vdk
 
@@ -126,7 +126,7 @@ the corresponding file type.
 
 
 License
-=======
+-------
 
 This program is made available under the BSD open source license. See the file
 License.txt for details.
