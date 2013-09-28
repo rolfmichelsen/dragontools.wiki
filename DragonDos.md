@@ -81,8 +81,8 @@ programs.
 
 
 
-####WRITE *filesystem file [localfile] [-basic] [-native load start]*
-####WRITE *filesystem file tapefile.CAS localfile*
+####WRITE *filesystem file [localfile]* [-basic] [-native *load start*]
+####WRITE *filesystem file tapefile*.CAS *localfile*
 
 The first form of this command copies file *localfile* from the host Windows
 filesystem to a file named *file* in the virtual DragonDos filesystem in
