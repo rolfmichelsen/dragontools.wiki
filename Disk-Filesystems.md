@@ -24,4 +24,5 @@ The filesystem is hosted in a virtual disk.  These virtual disk formats are curr
 |---------------------|------|-------|
 | VDK                 | Yes  | Yes   |
 | JVC / DSK           | Yes  | Yes   |
+| HFE                 | Yes  | Yes   |
 
